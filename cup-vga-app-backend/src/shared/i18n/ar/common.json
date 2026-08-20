@@ -1,0 +1,6 @@
+{
+  "INTERNAL_SERVER_ERROR": "حدث خطأ داخلي في الخادم.",
+  "DUPLICATE_VALUE": "القيمة مكررة للحقل {field}.",
+  "INVALID_FIELD": "قيمة غير صحيحة للحقل {field}: {value}.",
+  "TOO_MANY_REQUESTS": "عدد كبير من الطلبات. يرجى الانتظار قليلاً ثم المحاولة من جديد."
+}

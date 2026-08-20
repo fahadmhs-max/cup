@@ -1,0 +1,5 @@
+{
+  "NOT_FOUND": "Category not found.",
+  "TITLE_TAKEN": "A category with this title already exists.",
+  "INVALID_ID": "Invalid category id."
+}

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>889245373484-d29lubd5fle3m42rhrb4a4cr29pjepc9.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.889245373484-d29lubd5fle3m42rhrb4a4cr29pjepc9</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>889245373484-h9745qnmp8vkgufbe7i3iagq9jos867n.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyD9VFlmXW18HU8ZoIfw1DCNdz8dKGqsHPk</string>
+	<key>GCM_SENDER_ID</key>
+	<string>889245373484</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.vga.cup</string>
+	<key>PROJECT_ID</key>
+	<string>cupapp-dc67b</string>
+	<key>STORAGE_BUCKET</key>
+	<string>cupapp-dc67b.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:889245373484:ios:e9c5d8ea89a09fcb48ad89</string>
+</dict>
+</plist>

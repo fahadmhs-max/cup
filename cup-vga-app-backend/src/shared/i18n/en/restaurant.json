@@ -1,0 +1,9 @@
+{
+  "NOT_FOUND": "Restaurant not found.",
+  "ALREADY_EXISTS": "You already have a restaurant.",
+  "CATEGORY_NOT_FOUND": "Selected category does not exist.",
+  "DUPLICATE_OPERATING_DAYS": "Each day can appear at most once in operatingHours.",
+  "OPERATING_TIME_RANGE_INVALID": "closingTime must be after openingTime.",
+  "AT_LEAST_ONE": "Provide at least one field to update.",
+  "INVALID_ID": "restaurant id is not a valid id."
+}

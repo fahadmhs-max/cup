@@ -1,0 +1,106 @@
+{
+  "project_info": {
+    "project_number": "889245373484",
+    "project_id": "cupapp-dc67b",
+    "storage_bucket": "cupapp-dc67b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:889245373484:android:07b0e1a272a2ff1848ad89",
+        "android_client_info": {
+          "package_name": "com.cupmobileapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "889245373484-h9745qnmp8vkgufbe7i3iagq9jos867n.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.cupmobileapp",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "889245373484-63jo3gbk8df9tmh2ca15bkc8aikn6rjo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlnn2shOHXKQ-ycGQ6fc1EKbo-dsFzgRw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "889245373484-63jo3gbk8df9tmh2ca15bkc8aikn6rjo.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "889245373484-d29lubd5fle3m42rhrb4a4cr29pjepc9.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.vga.cup"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:889245373484:android:2691a9f4d03be43648ad89",
+        "android_client_info": {
+          "package_name": "com.vga.cup"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "889245373484-5qca1b0p48hagm7j8hs7n8k076ed036q.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.vga.cup",
+            "certificate_hash": "63a50f140a3174541a04e34a78a192352db3ea7d"
+          }
+        },
+        {
+          "client_id": "889245373484-uvphfso44t5aum2babk3gql3sqej9a54.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.vga.cup",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "889245373484-63jo3gbk8df9tmh2ca15bkc8aikn6rjo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlnn2shOHXKQ-ycGQ6fc1EKbo-dsFzgRw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "889245373484-63jo3gbk8df9tmh2ca15bkc8aikn6rjo.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "889245373484-d29lubd5fle3m42rhrb4a4cr29pjepc9.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.vga.cup"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

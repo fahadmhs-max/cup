@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cold-start launch background (pre-React-Native). Solid white background
+     ONLY — the centred logo was removed on purpose so this native pre-splash is
+     not perceived as a separate screen before the JS splash. White matches the
+     JS splash background, so the hand-off blends straight into it. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/splash_background" />
+</layer-list>

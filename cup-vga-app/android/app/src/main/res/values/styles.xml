@@ -1,0 +1,28 @@
+<resources>
+
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <!-- Customize your theme here. -->
+        <item name="android:editTextBackground">@drawable/rn_edit_text_material</item>
+
+        <!-- Edge-to-edge status bar setup -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <!-- Cold-start splash background (shown until React Native renders). -->
+        <item name="android:windowBackground">@drawable/splash_screen</item>
+    </style>
+
+    <!-- Launch theme: Android 12+ system splash (and backport on older OS) so a
+         branded splash shows immediately with no black frame. After the splash
+         we switch to AppTheme via postSplashScreenTheme. -->
+    <style name="AppTheme.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+        <!-- Transparent icon: no logo on the brief system splash, so there is no
+             separate "black background + centre logo" screen before the JS splash. -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_icon_transparent</item>
+        <item name="postSplashScreenTheme">@style/AppTheme</item>
+    </style>
+
+</resources>

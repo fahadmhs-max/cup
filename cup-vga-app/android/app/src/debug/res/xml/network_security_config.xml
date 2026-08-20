@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  DEBUG-ONLY network security config.
+
+  Overrides android/app/src/main/res/xml/network_security_config.xml for debug
+  builds only (resource merge: the variant file wins). Release builds keep the
+  restricted main config that permits cleartext to the prod host alone.
+
+  Why this exists: declaring android:networkSecurityConfig in the manifest makes
+  Android IGNORE android:usesCleartextTraffic on API 24+. The main config only
+  whitelists the prod host, so debug builds lost cleartext to the local dev
+  backend (10.0.2.2:1337) AND the Metro packager (10.0.2.2:8081) -> requests
+  failed with "CLEARTEXT communication ... not permitted" -> "No internet
+  connection".
+
+  Debug builds are never shipped, so we permit cleartext to every host. This
+  covers the emulator (10.0.2.2 / 10.0.3.2), localhost, and any LAN IP set via
+  DEV_LAN_HOST when testing against a local backend from a real device.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

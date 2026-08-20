@@ -1,0 +1,6 @@
+{
+  "INTERNAL_SERVER_ERROR": "Internal server error.",
+  "DUPLICATE_VALUE": "Duplicate value for {field}.",
+  "INVALID_FIELD": "Invalid {field}: {value}.",
+  "TOO_MANY_REQUESTS": "Too many requests. Please slow down and try again shortly."
+}

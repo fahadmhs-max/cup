@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Production API is HTTP-only (no TLS). Allow cleartext just for that host. -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">15.207.17.242</domain>
+    </domain-config>
+</network-security-config>

@@ -1,0 +1,7 @@
+{
+  "FILE_REQUIRED": "الملف مطلوب.",
+  "FILE_TOO_LARGE": "حجم الملف كبير جدًا.",
+  "INVALID_FILE_TYPE": "نوع الملف غير مدعوم.",
+  "INVALID_FOLDER": "مجلد الرفع غير صالح.",
+  "KEY_REQUIRED": "مفتاح الكائن مطلوب."
+}

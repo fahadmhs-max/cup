@@ -1,0 +1,7 @@
+{
+  "NOT_FOUND": "Notification not found.",
+  "INVALID_ID": "notification id is not a valid id.",
+  "MARKED_READ": "Notification marked as read.",
+  "ALL_MARKED_READ": "All notifications marked as read.",
+  "DEVICE_TOKEN_SAVED": "Device token registered."
+}

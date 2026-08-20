@@ -1,0 +1,5 @@
+{
+  "NOT_FOUND": "This restaurant is not in your favorites.",
+  "RESTAURANT_NOT_FOUND": "Selected restaurant does not exist.",
+  "INVALID_ID": "restaurantId is not a valid id."
+}

@@ -1,0 +1,7 @@
+{
+  "FILE_REQUIRED": "A file is required.",
+  "FILE_TOO_LARGE": "File is too large.",
+  "INVALID_FILE_TYPE": "Unsupported file type.",
+  "INVALID_FOLDER": "Invalid upload folder.",
+  "KEY_REQUIRED": "A valid object key is required."
+}

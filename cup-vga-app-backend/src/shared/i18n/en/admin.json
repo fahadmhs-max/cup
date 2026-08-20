@@ -1,0 +1,22 @@
+{
+  "INVALID_CREDENTIALS": "Invalid email or password.",
+  "UNAUTHORIZED": "Admin authentication required.",
+  "INVALID_TOKEN_TYPE": "Invalid token type.",
+  "REFRESH_TOKEN_MISSING": "Refresh token missing.",
+  "REFRESH_TOKEN_REVOKED": "Refresh token revoked.",
+  "CURRENT_PASSWORD_INVALID": "Current password is incorrect.",
+  "PASSWORD_CONFIRM_MISMATCH": "newPassword and confirmPassword must match.",
+  "NOT_FOUND": "Admin not found.",
+  "SIGNED_OUT": "Signed out.",
+  "PASSWORD_UPDATED": "Password updated.",
+  "AT_LEAST_ONE": "Provide at least one field to update.",
+  "USER_NOT_FOUND": "User not found.",
+  "USER_INVALID_ID": "user id is not a valid id.",
+  "RESTAURANT_NOT_FOUND": "Restaurant not found.",
+  "RESTAURANT_INVALID_ID": "restaurant id is not a valid id.",
+  "REJECTION_REASON_REQUIRED": "rejectionReason is required when rejecting a restaurant.",
+  "BANNER_NOT_FOUND": "Banner not found.",
+  "BANNER_INVALID_ID": "banner id is not a valid id.",
+  "BANNER_LIMIT_REACHED": "You can have at most 3 active banners.",
+  "CAMPAIGN_RECIPIENTS_REQUIRED": "userIds must be a non-empty array when audience is 'selected'."
+}

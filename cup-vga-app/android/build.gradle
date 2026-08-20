@@ -1,0 +1,38 @@
+buildscript {
+    ext {
+        buildToolsVersion = "36.0.0"
+        minSdkVersion = 24
+        compileSdkVersion = 36
+        targetSdkVersion = 36
+        ndkVersion = "27.1.12297006"
+        kotlinVersion = "2.1.20"
+    }
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath("com.android.tools.build:gradle")
+        classpath("com.facebook.react:react-native-gradle-plugin")
+        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin")
+        classpath("com.google.gms:google-services:4.4.2")
+    }
+}
+
+apply plugin: "com.facebook.react.rootproject"
+
+// react-native-maps pulls play-services-location:21.3.0 (where
+// FusedLocationProviderClient is an INTERFACE), but react-native-geolocation-service
+// declares 18.0.0 (where it was a CLASS) and compiles its own module against that.
+// The version mismatch crashes at runtime with:
+//   IncompatibleClassChangeError: Found interface FusedLocationProviderClient,
+//   but class was expected  (RNFusedLocation.getCurrentLocation)
+// Forcing a single 21.x version everywhere makes the geolocation module recompile
+// against the interface, so compile-time and runtime dispatch agree.
+allprojects {
+    configurations.all {
+        resolutionStrategy {
+            force "com.google.android.gms:play-services-location:21.3.0"
+        }
+    }
+}

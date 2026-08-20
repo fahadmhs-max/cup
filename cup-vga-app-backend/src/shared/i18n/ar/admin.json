@@ -1,0 +1,22 @@
+{
+  "INVALID_CREDENTIALS": "البريد الإلكتروني أو كلمة المرور غير صحيحة.",
+  "UNAUTHORIZED": "يلزم تسجيل دخول المسؤول.",
+  "INVALID_TOKEN_TYPE": "نوع الرمز غير صحيح.",
+  "REFRESH_TOKEN_MISSING": "رمز التحديث مفقود.",
+  "REFRESH_TOKEN_REVOKED": "تم إبطال رمز التحديث.",
+  "CURRENT_PASSWORD_INVALID": "كلمة المرور الحالية غير صحيحة.",
+  "PASSWORD_CONFIRM_MISMATCH": "يجب أن تتطابق كلمة المرور الجديدة مع تأكيدها.",
+  "NOT_FOUND": "المسؤول غير موجود.",
+  "SIGNED_OUT": "تم تسجيل الخروج.",
+  "PASSWORD_UPDATED": "تم تحديث كلمة المرور.",
+  "AT_LEAST_ONE": "يرجى تقديم حقل واحد على الأقل للتحديث.",
+  "USER_NOT_FOUND": "المستخدم غير موجود.",
+  "USER_INVALID_ID": "معرّف المستخدم غير صالح.",
+  "RESTAURANT_NOT_FOUND": "المطعم غير موجود.",
+  "RESTAURANT_INVALID_ID": "معرّف المطعم غير صالح.",
+  "REJECTION_REASON_REQUIRED": "سبب الرفض مطلوب عند رفض المطعم.",
+  "BANNER_NOT_FOUND": "البانر غير موجود.",
+  "BANNER_INVALID_ID": "معرّف البانر غير صالح.",
+  "BANNER_LIMIT_REACHED": "يمكنك الحصول على 3 بانرات نشطة كحد أقصى.",
+  "CAMPAIGN_RECIPIENTS_REQUIRED": "يجب تحديد مستخدمين عند اختيار جمهور \"محدد\"."
+}

@@ -1,0 +1,9 @@
+{
+  "NOT_FOUND": "Offer not found.",
+  "RESTAURANT_REQUIRED": "Create your restaurant before adding offers.",
+  "DISCOUNT_REQUIRED": "discount is required when the offer is not free.",
+  "DATE_RANGE_INVALID": "endDate must be on or after startDate.",
+  "HAPPY_HOUR_RANGE_INVALID": "Happy hour endTime must be after startTime.",
+  "AT_LEAST_ONE": "Provide at least one field to update.",
+  "INVALID_ID": "offer id is not a valid id."
+}
